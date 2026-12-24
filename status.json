@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-24T14:18:59.391Z",
-  "timestampThai": "24 ธ.ค. 2569 เวลา 21:19:04 น.",
+  "timestamp": "2026-12-24T14:29:40.037Z",
+  "timestampThai": "24 ธ.ค. 2569 เวลา 21:29:42 น.",
   "systemState": "OPERATIONAL",
   "systemStateMessage": "ทุกระบบหลักทำงานปกติสมบูรณ์ (100% Operational)",
   "financials": {
@@ -25,7 +25,7 @@
       },
       "estimatedMonthlySavingsThb": 12500,
       "policy": "FREE-FIRST / ZERO-COST-FIRST — ทุกตัวเลขตรวจสอบจากสัญญา AIS, สลิปธนาคาร, และใบเสร็จจริง 100%",
-      "lastUpdatedThai": "24 ธ.ค. 2569 เวลา 21:19:04 น."
+      "lastUpdatedThai": "24 ธ.ค. 2569 เวลา 21:29:42 น."
     },
     "history2026": {
       "currency": "THB",
@@ -826,16 +826,16 @@
     "endpointsTotal": 6,
     "mcpConnected": 8,
     "mcpTotal": 9,
-    "hostUptime": "2d 7h 37m",
-    "hostUptimeThai": "2 วัน 7 ชั่วโมง 37 นาที",
-    "hostVitals": "SSD 188Gi ว่าง · RAM 16GB · M2 Pro",
-    "freeDisk": "188Gi",
-    "swapUsage": "11489.50M",
+    "hostUptime": "2d 7h 47m",
+    "hostUptimeThai": "2 วัน 7 ชั่วโมง 47 นาที",
+    "hostVitals": "SSD 190Gi ว่าง · RAM 16GB · M2 Pro",
+    "freeDisk": "190Gi",
+    "swapUsage": "10439.12M",
     "battery": "80%",
-    "cpuLoad": "35.35, 32.94, 32.12",
+    "cpuLoad": "19.24, 19.60, 25.07",
     "internetSpeed": "279.3 ⬇️ / 695.4 ⬆️ Mbps",
     "internetCeiling": "500 Mbps (MikroTik PCQ)",
-    "pingLatency": "55ms",
+    "pingLatency": "32ms",
     "totalMonthlyThb": 12677.01,
     "totalMonthlyUsd": 372.85,
     "monthlySavingsThb": 12500
@@ -843,7 +843,7 @@
   "network": {
     "downloadMbps": 279.3,
     "uploadMbps": 695.4,
-    "pingMs": "55ms",
+    "pingMs": "32ms",
     "dnsPingMs": "2.1ms",
     "responsivenessRpm": 42.5,
     "rateLimitCeilingMbps": 500,
@@ -952,19 +952,19 @@
     "hostname": "MacBook-Pro-2.local",
     "platform": "MacBook Pro Apple Silicon M2 Pro (12 Cores)",
     "osVersion": "27.2.1",
-    "uptime": "2d 7h 37m",
-    "uptimeThai": "2 วัน 7 ชั่วโมง 37 นาที",
+    "uptime": "2d 7h 47m",
+    "uptimeThai": "2 วัน 7 ชั่วโมง 47 นาที",
     "sleepDisabled": false,
     "powerStatus": "AC Power (80% · Sleep Disabled · Always-On)",
     "cpuCores": 12,
     "cpuLoad": [
-      "35.35",
-      "32.94",
-      "32.12"
+      "19.24",
+      "19.60",
+      "25.07"
     ],
     "ramTotal": "16 GB Unified Memory",
-    "swapUsed": "11489.50M",
-    "diskAvailable": "188Gi",
+    "swapUsed": "10439.12M",
+    "diskAvailable": "190Gi",
     "diskUsedPercent": "79%"
   },
   "macbookProM2": {
@@ -972,11 +972,11 @@
     "cost": "฿0 / เดือน (Hardware ซื้อขาด)",
     "billingDate": "ไม่มีค่าบริการรายเดือน",
     "vitals": {
-      "uptimeThai": "2 วัน 7 ชั่วโมง 37 นาที",
-      "cpuLoad": "35.35, 32.94, 32.12",
-      "freeDisk": "188Gi",
+      "uptimeThai": "2 วัน 7 ชั่วโมง 47 นาที",
+      "cpuLoad": "19.24, 19.60, 25.07",
+      "freeDisk": "190Gi",
       "usedDiskPercent": "79%",
-      "swapUsed": "11489.50M",
+      "swapUsed": "10439.12M",
       "battery": "80%",
       "powerStatus": "AC Power (80% · Sleep Disabled · Always-On)"
     },
@@ -1274,7 +1274,7 @@
       "domain": "b8b.group",
       "type": "Platform Hub",
       "code": 302,
-      "latency": "540ms",
+      "latency": "107ms",
       "ok": true,
       "ssl": {
         "ok": true,
@@ -1292,7 +1292,7 @@
       "domain": "b8b.homes",
       "type": "Cloudflare Pages",
       "code": 200,
-      "latency": "248ms",
+      "latency": "150ms",
       "ok": true,
       "ssl": {
         "ok": true,
@@ -1310,7 +1310,7 @@
       "domain": "trip.b8b.homes",
       "type": "Cloudflare Pages",
       "code": 200,
-      "latency": "76ms",
+      "latency": "104ms",
       "ok": true,
       "ssl": {
         "ok": true,
@@ -1328,7 +1328,7 @@
       "domain": "b8b.group",
       "type": "Web Platform",
       "code": 302,
-      "latency": "64ms",
+      "latency": "212ms",
       "ok": true,
       "ssl": {
         "ok": true,
@@ -1346,7 +1346,7 @@
       "domain": "b8b.group",
       "type": "Web Platform",
       "code": 302,
-      "latency": "438ms",
+      "latency": "320ms",
       "ok": true,
       "ssl": {
         "ok": true,
@@ -1364,7 +1364,7 @@
       "domain": "bwork.b8b.group",
       "type": "Worker Health",
       "code": 200,
-      "latency": "314ms",
+      "latency": "353ms",
       "ok": true,
       "ssl": {
         "ok": true,
@@ -1500,7 +1500,7 @@
   ],
   "trustAndVerification": {
     "summary": "LINE ผ่านการรับรองโล่น้ำเงิน 100% 🔵 · Stripe พร้อมรับเงิน · Google ตรวจสอบ Scopes",
-    "lastSyncThai": "24 ธ.ค. 2569 เวลา 21:19:04 น.",
+    "lastSyncThai": "24 ธ.ค. 2569 เวลา 21:29:42 น.",
     "bwork": {
       "line": {
         "name": "LINE Official Account (@bwork / @254yglkl)",
