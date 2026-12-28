@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-28T10:19:14.284Z",
-  "timestampThai": "28 ธ.ค. 2569 เวลา 17:19:15 น.",
+  "timestamp": "2026-12-28T10:29:27.291Z",
+  "timestampThai": "28 ธ.ค. 2569 เวลา 17:29:28 น.",
   "systemState": "OPERATIONAL",
   "systemStateMessage": "ทุกระบบหลักทำงานปกติสมบูรณ์ (100% Operational)",
   "financials": {
@@ -25,7 +25,7 @@
       },
       "estimatedMonthlySavingsThb": 12500,
       "policy": "FREE-FIRST / ZERO-COST-FIRST — ทุกตัวเลขตรวจสอบจากสัญญา AIS, สลิปธนาคาร, และใบเสร็จจริง 100%",
-      "lastUpdatedThai": "28 ธ.ค. 2569 เวลา 17:19:15 น."
+      "lastUpdatedThai": "28 ธ.ค. 2569 เวลา 17:29:28 น."
     },
     "history2026": {
       "currency": "THB",
@@ -826,16 +826,16 @@
     "endpointsTotal": 6,
     "mcpConnected": 8,
     "mcpTotal": 9,
-    "hostUptime": "3d 7h 1m",
-    "hostUptimeThai": "3 วัน 7 ชั่วโมง 1 นาที",
+    "hostUptime": "3d 7h 11m",
+    "hostUptimeThai": "3 วัน 7 ชั่วโมง 11 นาที",
     "hostVitals": "SSD 197Gi ว่าง · RAM 16GB · M2 Pro",
     "freeDisk": "197Gi",
-    "swapUsage": "11071.19M",
+    "swapUsage": "11047.19M",
     "battery": "79%",
-    "cpuLoad": "4.32, 4.50, 4.68",
+    "cpuLoad": "4.83, 4.58, 4.56",
     "internetSpeed": "279.3 ⬇️ / 695.4 ⬆️ Mbps",
     "internetCeiling": "500 Mbps (MikroTik PCQ)",
-    "pingLatency": "21ms",
+    "pingLatency": "23ms",
     "totalMonthlyThb": 12677.01,
     "totalMonthlyUsd": 372.85,
     "monthlySavingsThb": 12500
@@ -843,7 +843,7 @@
   "network": {
     "downloadMbps": 279.3,
     "uploadMbps": 695.4,
-    "pingMs": "21ms",
+    "pingMs": "23ms",
     "dnsPingMs": "2.1ms",
     "responsivenessRpm": 42.5,
     "rateLimitCeilingMbps": 500,
@@ -952,18 +952,18 @@
     "hostname": "MacBook-Pro-2.local",
     "platform": "MacBook Pro Apple Silicon M2 Pro (12 Cores)",
     "osVersion": "27.3.1",
-    "uptime": "3d 7h 1m",
-    "uptimeThai": "3 วัน 7 ชั่วโมง 1 นาที",
+    "uptime": "3d 7h 11m",
+    "uptimeThai": "3 วัน 7 ชั่วโมง 11 นาที",
     "sleepDisabled": false,
     "powerStatus": "AC Power (79% · Sleep Disabled · Always-On)",
     "cpuCores": 12,
     "cpuLoad": [
-      "4.32",
-      "4.50",
-      "4.68"
+      "4.83",
+      "4.58",
+      "4.56"
     ],
     "ramTotal": "16 GB Unified Memory",
-    "swapUsed": "11071.19M",
+    "swapUsed": "11047.19M",
     "diskAvailable": "197Gi",
     "diskUsedPercent": "78%"
   },
@@ -972,11 +972,11 @@
     "cost": "฿0 / เดือน (Hardware ซื้อขาด)",
     "billingDate": "ไม่มีค่าบริการรายเดือน",
     "vitals": {
-      "uptimeThai": "3 วัน 7 ชั่วโมง 1 นาที",
-      "cpuLoad": "4.32, 4.50, 4.68",
+      "uptimeThai": "3 วัน 7 ชั่วโมง 11 นาที",
+      "cpuLoad": "4.83, 4.58, 4.56",
       "freeDisk": "197Gi",
       "usedDiskPercent": "78%",
-      "swapUsed": "11071.19M",
+      "swapUsed": "11047.19M",
       "battery": "79%",
       "powerStatus": "AC Power (79% · Sleep Disabled · Always-On)"
     },
@@ -1274,7 +1274,7 @@
       "domain": "b8b.group",
       "type": "Platform Hub",
       "code": 302,
-      "latency": "75ms",
+      "latency": "102ms",
       "ok": true,
       "ssl": {
         "ok": true,
@@ -1328,7 +1328,7 @@
       "domain": "b8b.group",
       "type": "Web Platform",
       "code": 302,
-      "latency": "35ms",
+      "latency": "50ms",
       "ok": true,
       "ssl": {
         "ok": true,
@@ -1346,7 +1346,7 @@
       "domain": "b8b.group",
       "type": "Web Platform",
       "code": 302,
-      "latency": "40ms",
+      "latency": "49ms",
       "ok": true,
       "ssl": {
         "ok": true,
@@ -1364,7 +1364,7 @@
       "domain": "bwork.b8b.group",
       "type": "Worker Health",
       "code": 200,
-      "latency": "309ms",
+      "latency": "307ms",
       "ok": true,
       "ssl": {
         "ok": true,
@@ -1500,7 +1500,7 @@
   ],
   "trustAndVerification": {
     "summary": "LINE ผ่านการรับรองโล่น้ำเงิน 100% 🔵 · Stripe พร้อมรับเงิน · Google ตรวจสอบ Scopes",
-    "lastSyncThai": "28 ธ.ค. 2569 เวลา 17:19:15 น.",
+    "lastSyncThai": "28 ธ.ค. 2569 เวลา 17:29:28 น.",
     "bwork": {
       "line": {
         "name": "LINE Official Account (@bwork / @254yglkl)",
