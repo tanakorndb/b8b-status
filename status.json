@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-28T23:06:20.958Z",
-  "timestampThai": "29 ธ.ค. 2569 เวลา 06:06:21 น.",
+  "timestamp": "2026-12-28T23:16:34.160Z",
+  "timestampThai": "29 ธ.ค. 2569 เวลา 06:16:35 น.",
   "systemState": "OPERATIONAL",
   "systemStateMessage": "ทุกระบบหลักทำงานปกติสมบูรณ์ (100% Operational)",
   "financials": {
@@ -25,7 +25,7 @@
       },
       "estimatedMonthlySavingsThb": 12500,
       "policy": "FREE-FIRST / ZERO-COST-FIRST — ทุกตัวเลขตรวจสอบจากสัญญา AIS, สลิปธนาคาร, และใบเสร็จจริง 100%",
-      "lastUpdatedThai": "29 ธ.ค. 2569 เวลา 06:06:21 น."
+      "lastUpdatedThai": "29 ธ.ค. 2569 เวลา 06:16:35 น."
     },
     "history2026": {
       "currency": "THB",
@@ -826,13 +826,13 @@
     "endpointsTotal": 6,
     "mcpConnected": 8,
     "mcpTotal": 9,
-    "hostUptime": "3d 19h 48m",
-    "hostUptimeThai": "3 วัน 19 ชั่วโมง 48 นาที",
+    "hostUptime": "3d 19h 58m",
+    "hostUptimeThai": "3 วัน 19 ชั่วโมง 58 นาที",
     "hostVitals": "SSD 200Gi ว่าง · RAM 16GB · M2 Pro",
     "freeDisk": "200Gi",
-    "swapUsage": "11283.19M",
+    "swapUsage": "11401.44M",
     "battery": "79%",
-    "cpuLoad": "4.43, 4.56, 4.66",
+    "cpuLoad": "5.66, 4.56, 4.51",
     "internetSpeed": "279.3 ⬇️ / 695.4 ⬆️ Mbps",
     "internetCeiling": "500 Mbps (MikroTik PCQ)",
     "pingLatency": "21ms",
@@ -952,18 +952,18 @@
     "hostname": "MacBook-Pro-2.local",
     "platform": "MacBook Pro Apple Silicon M2 Pro (12 Cores)",
     "osVersion": "27.3.1",
-    "uptime": "3d 19h 48m",
-    "uptimeThai": "3 วัน 19 ชั่วโมง 48 นาที",
+    "uptime": "3d 19h 58m",
+    "uptimeThai": "3 วัน 19 ชั่วโมง 58 นาที",
     "sleepDisabled": false,
     "powerStatus": "AC Power (79% · Sleep Disabled · Always-On)",
     "cpuCores": 12,
     "cpuLoad": [
-      "4.43",
+      "5.66",
       "4.56",
-      "4.66"
+      "4.51"
     ],
     "ramTotal": "16 GB Unified Memory",
-    "swapUsed": "11283.19M",
+    "swapUsed": "11401.44M",
     "diskAvailable": "200Gi",
     "diskUsedPercent": "78%"
   },
@@ -972,11 +972,11 @@
     "cost": "฿0 / เดือน (Hardware ซื้อขาด)",
     "billingDate": "ไม่มีค่าบริการรายเดือน",
     "vitals": {
-      "uptimeThai": "3 วัน 19 ชั่วโมง 48 นาที",
-      "cpuLoad": "4.43, 4.56, 4.66",
+      "uptimeThai": "3 วัน 19 ชั่วโมง 58 นาที",
+      "cpuLoad": "5.66, 4.56, 4.51",
       "freeDisk": "200Gi",
       "usedDiskPercent": "78%",
-      "swapUsed": "11283.19M",
+      "swapUsed": "11401.44M",
       "battery": "79%",
       "powerStatus": "AC Power (79% · Sleep Disabled · Always-On)"
     },
@@ -1274,7 +1274,7 @@
       "domain": "b8b.group",
       "type": "Platform Hub",
       "code": 302,
-      "latency": "69ms",
+      "latency": "73ms",
       "ok": true,
       "ssl": {
         "ok": true,
@@ -1292,7 +1292,7 @@
       "domain": "b8b.homes",
       "type": "Cloudflare Pages",
       "code": 200,
-      "latency": "95ms",
+      "latency": "105ms",
       "ok": true,
       "ssl": {
         "ok": true,
@@ -1310,7 +1310,7 @@
       "domain": "trip.b8b.homes",
       "type": "Cloudflare Pages",
       "code": 200,
-      "latency": "74ms",
+      "latency": "67ms",
       "ok": true,
       "ssl": {
         "ok": true,
@@ -1328,7 +1328,7 @@
       "domain": "b8b.group",
       "type": "Web Platform",
       "code": 302,
-      "latency": "37ms",
+      "latency": "38ms",
       "ok": true,
       "ssl": {
         "ok": true,
@@ -1346,7 +1346,7 @@
       "domain": "b8b.group",
       "type": "Web Platform",
       "code": 302,
-      "latency": "39ms",
+      "latency": "54ms",
       "ok": true,
       "ssl": {
         "ok": true,
@@ -1364,7 +1364,7 @@
       "domain": "bwork.b8b.group",
       "type": "Worker Health",
       "code": 200,
-      "latency": "372ms",
+      "latency": "348ms",
       "ok": true,
       "ssl": {
         "ok": true,
@@ -1500,7 +1500,7 @@
   ],
   "trustAndVerification": {
     "summary": "LINE ผ่านการรับรองโล่น้ำเงิน 100% 🔵 · Stripe พร้อมรับเงิน · Google ตรวจสอบ Scopes",
-    "lastSyncThai": "29 ธ.ค. 2569 เวลา 06:06:21 น.",
+    "lastSyncThai": "29 ธ.ค. 2569 เวลา 06:16:35 น.",
     "bwork": {
       "line": {
         "name": "LINE Official Account (@bwork / @254yglkl)",
