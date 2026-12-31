@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-31T15:57:32.806Z",
-  "timestampThai": "31 ธ.ค. 2569 เวลา 22:57:33 น.",
+  "timestamp": "2026-12-31T16:03:32.503Z",
+  "timestampThai": "31 ธ.ค. 2569 เวลา 23:03:33 น.",
   "systemState": "OPERATIONAL",
   "systemStateMessage": "ทุกระบบหลักทำงานปกติสมบูรณ์ (100% Operational)",
   "financials": {
@@ -25,7 +25,7 @@
       },
       "estimatedMonthlySavingsThb": 12500,
       "policy": "FREE-FIRST / ZERO-COST-FIRST — ทุกตัวเลขตรวจสอบจากสัญญา AIS, สลิปธนาคาร, และใบเสร็จจริง 100%",
-      "lastUpdatedThai": "31 ธ.ค. 2569 เวลา 22:57:33 น."
+      "lastUpdatedThai": "31 ธ.ค. 2569 เวลา 23:03:33 น."
     },
     "history2026": {
       "currency": "THB",
@@ -826,16 +826,16 @@
     "endpointsTotal": 6,
     "mcpConnected": 8,
     "mcpTotal": 9,
-    "hostUptime": "6d 12h 39m",
-    "hostUptimeThai": "6 วัน 12 ชั่วโมง 39 นาที",
-    "hostVitals": "SSD 205Gi ว่าง · RAM 16GB · M2 Pro",
-    "freeDisk": "205Gi",
-    "swapUsage": "10629.50M",
-    "battery": "78%",
-    "cpuLoad": "12.28, 9.66, 9.71",
+    "hostUptime": "0d 0h 2m",
+    "hostUptimeThai": "0 วัน 0 ชั่วโมง 2 นาที",
+    "hostVitals": "SSD 223Gi ว่าง · RAM 16GB · M2 Pro",
+    "freeDisk": "223Gi",
+    "swapUsage": "0.00M",
+    "battery": "77%",
+    "cpuLoad": "325.96, 94.18, 35.40",
     "internetSpeed": "279.3 ⬇️ / 695.4 ⬆️ Mbps",
     "internetCeiling": "500 Mbps (MikroTik PCQ)",
-    "pingLatency": "21ms",
+    "pingLatency": "22ms",
     "totalMonthlyThb": 12677.01,
     "totalMonthlyUsd": 372.85,
     "monthlySavingsThb": 12500
@@ -843,7 +843,7 @@
   "network": {
     "downloadMbps": 279.3,
     "uploadMbps": 695.4,
-    "pingMs": "21ms",
+    "pingMs": "22ms",
     "dnsPingMs": "2.1ms",
     "responsivenessRpm": 42.5,
     "rateLimitCeilingMbps": 500,
@@ -952,33 +952,33 @@
     "hostname": "MacBook-Pro-2.local",
     "platform": "MacBook Pro Apple Silicon M2 Pro (12 Cores)",
     "osVersion": "27.3.1",
-    "uptime": "6d 12h 39m",
-    "uptimeThai": "6 วัน 12 ชั่วโมง 39 นาที",
+    "uptime": "0d 0h 2m",
+    "uptimeThai": "0 วัน 0 ชั่วโมง 2 นาที",
     "sleepDisabled": false,
-    "powerStatus": "AC Power (78% · Sleep Disabled · Always-On)",
+    "powerStatus": "AC Power (77% · Sleep Disabled · Always-On)",
     "cpuCores": 12,
     "cpuLoad": [
-      "12.28",
-      "9.66",
-      "9.71"
+      "325.96",
+      "94.18",
+      "35.40"
     ],
     "ramTotal": "16 GB Unified Memory",
-    "swapUsed": "10629.50M",
-    "diskAvailable": "205Gi",
-    "diskUsedPercent": "78%"
+    "swapUsed": "0.00M",
+    "diskAvailable": "223Gi",
+    "diskUsedPercent": "76%"
   },
   "macbookProM2": {
     "model": "MacBook Pro 14\" (Apple Silicon M2 Pro 12C / 16GB)",
     "cost": "฿0 / เดือน (Hardware ซื้อขาด)",
     "billingDate": "ไม่มีค่าบริการรายเดือน",
     "vitals": {
-      "uptimeThai": "6 วัน 12 ชั่วโมง 39 นาที",
-      "cpuLoad": "12.28, 9.66, 9.71",
-      "freeDisk": "205Gi",
-      "usedDiskPercent": "78%",
-      "swapUsed": "10629.50M",
-      "battery": "78%",
-      "powerStatus": "AC Power (78% · Sleep Disabled · Always-On)"
+      "uptimeThai": "0 วัน 0 ชั่วโมง 2 นาที",
+      "cpuLoad": "325.96, 94.18, 35.40",
+      "freeDisk": "223Gi",
+      "usedDiskPercent": "76%",
+      "swapUsed": "0.00M",
+      "battery": "77%",
+      "powerStatus": "AC Power (77% · Sleep Disabled · Always-On)"
     },
     "spacesBaseline": {
       "order": [
@@ -1175,7 +1175,7 @@
       "runner": "mac-owner-gov",
       "service": "กระทรวง อปท Web / API",
       "status": "online",
-      "pid": "2208",
+      "pid": "2468",
       "launchAgent": true,
       "busy": false,
       "cost": "฿0 / เดือน (Self-Hosted บน Mac M2)",
@@ -1187,7 +1187,7 @@
       "runner": "mac-owner-bazi",
       "service": "Banii Bazi Fortune Engine 1",
       "status": "online",
-      "pid": "2207",
+      "pid": "2467",
       "launchAgent": true,
       "busy": false,
       "cost": "฿0 / เดือน (Self-Hosted บน Mac M2)",
@@ -1199,7 +1199,7 @@
       "runner": "mac-owner-bazi-2",
       "service": "Banii Bazi Fortune Engine 2",
       "status": "online",
-      "pid": "2227",
+      "pid": "2485",
       "launchAgent": true,
       "busy": false,
       "cost": "฿0 / เดือน (Self-Hosted บน Mac M2)",
@@ -1211,7 +1211,7 @@
       "runner": "mac-owner-trip",
       "service": "Banii Trip Travel OS Platform",
       "status": "online",
-      "pid": "2176",
+      "pid": "2439",
       "launchAgent": true,
       "busy": false,
       "cost": "฿0 / เดือน (Self-Hosted บน Mac M2)",
@@ -1223,7 +1223,7 @@
       "runner": "mac-owner-pp",
       "service": "Power Passive Wealth Engine",
       "status": "online",
-      "pid": "2220",
+      "pid": "2478",
       "launchAgent": true,
       "busy": false,
       "cost": "฿0 / เดือน (Self-Hosted บน Mac M2)",
@@ -1235,7 +1235,7 @@
       "runner": "mac-owner-bwork",
       "service": "Bwork LINE Bot & Worker Hub",
       "status": "online",
-      "pid": "71357",
+      "pid": "2453",
       "launchAgent": true,
       "busy": false,
       "cost": "฿0 / เดือน (Self-Hosted บน Mac M2)",
@@ -1247,7 +1247,7 @@
       "runner": "mac-owner-lands",
       "service": "B8B Real Estate Asset Portal",
       "status": "online",
-      "pid": "2221",
+      "pid": "2479",
       "launchAgent": true,
       "busy": false,
       "cost": "฿0 / เดือน (Self-Hosted บน Mac M2)",
@@ -1259,7 +1259,7 @@
       "runner": "mac-owner-bottrade",
       "service": "Automated Quantitative Trading",
       "status": "online",
-      "pid": "2223",
+      "pid": "2481",
       "launchAgent": true,
       "busy": false,
       "cost": "฿0 / เดือน (Self-Hosted บน Mac M2)",
@@ -1274,7 +1274,7 @@
       "domain": "b8b.group",
       "type": "Platform Hub",
       "code": 302,
-      "latency": "61ms",
+      "latency": "94ms",
       "ok": true,
       "ssl": {
         "ok": true,
@@ -1292,7 +1292,7 @@
       "domain": "b8b.homes",
       "type": "Cloudflare Pages",
       "code": 200,
-      "latency": "110ms",
+      "latency": "76ms",
       "ok": true,
       "ssl": {
         "ok": true,
@@ -1310,7 +1310,7 @@
       "domain": "trip.b8b.homes",
       "type": "Cloudflare Pages",
       "code": 200,
-      "latency": "87ms",
+      "latency": "69ms",
       "ok": true,
       "ssl": {
         "ok": true,
@@ -1328,7 +1328,7 @@
       "domain": "b8b.group",
       "type": "Web Platform",
       "code": 302,
-      "latency": "108ms",
+      "latency": "52ms",
       "ok": true,
       "ssl": {
         "ok": true,
@@ -1346,7 +1346,7 @@
       "domain": "b8b.group",
       "type": "Web Platform",
       "code": 302,
-      "latency": "49ms",
+      "latency": "41ms",
       "ok": true,
       "ssl": {
         "ok": true,
@@ -1364,7 +1364,7 @@
       "domain": "bwork.b8b.group",
       "type": "Worker Health",
       "code": 200,
-      "latency": "361ms",
+      "latency": "245ms",
       "ok": true,
       "ssl": {
         "ok": true,
@@ -1500,7 +1500,7 @@
   ],
   "trustAndVerification": {
     "summary": "LINE ผ่านการรับรองโล่น้ำเงิน 100% 🔵 · Stripe พร้อมรับเงิน · Google ตรวจสอบ Scopes",
-    "lastSyncThai": "31 ธ.ค. 2569 เวลา 22:57:33 น.",
+    "lastSyncThai": "31 ธ.ค. 2569 เวลา 23:03:33 น.",
     "bwork": {
       "line": {
         "name": "LINE Official Account (@bwork / @254yglkl)",
