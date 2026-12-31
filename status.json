@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-31T19:48:52.765Z",
-  "timestampThai": "1 ม.ค. 2570 เวลา 02:48:53 น.",
+  "timestamp": "2026-12-31T19:59:05.914Z",
+  "timestampThai": "1 ม.ค. 2570 เวลา 02:59:06 น.",
   "systemState": "OPERATIONAL",
   "systemStateMessage": "ทุกระบบหลักทำงานปกติสมบูรณ์ (100% Operational)",
   "financials": {
@@ -25,7 +25,7 @@
       },
       "estimatedMonthlySavingsThb": 12500,
       "policy": "FREE-FIRST / ZERO-COST-FIRST — ทุกตัวเลขตรวจสอบจากสัญญา AIS, สลิปธนาคาร, และใบเสร็จจริง 100%",
-      "lastUpdatedThai": "1 ม.ค. 2570 เวลา 02:48:53 น."
+      "lastUpdatedThai": "1 ม.ค. 2570 เวลา 02:59:06 น."
     },
     "history2026": {
       "currency": "THB",
@@ -826,13 +826,13 @@
     "endpointsTotal": 6,
     "mcpConnected": 8,
     "mcpTotal": 9,
-    "hostUptime": "0d 3h 48m",
-    "hostUptimeThai": "0 วัน 3 ชั่วโมง 48 นาที",
-    "hostVitals": "SSD 214Gi ว่าง · RAM 16GB · M2 Pro",
-    "freeDisk": "214Gi",
-    "swapUsage": "6687.12M",
+    "hostUptime": "0d 3h 58m",
+    "hostUptimeThai": "0 วัน 3 ชั่วโมง 58 นาที",
+    "hostVitals": "SSD 212Gi ว่าง · RAM 16GB · M2 Pro",
+    "freeDisk": "212Gi",
+    "swapUsage": "8597.31M",
     "battery": "80%",
-    "cpuLoad": "5.19, 4.62, 4.84",
+    "cpuLoad": "3.11, 4.32, 4.91",
     "internetSpeed": "279.3 ⬇️ / 695.4 ⬆️ Mbps",
     "internetCeiling": "500 Mbps (MikroTik PCQ)",
     "pingLatency": "20ms",
@@ -952,19 +952,19 @@
     "hostname": "MacBook-Pro-2.local",
     "platform": "MacBook Pro Apple Silicon M2 Pro (12 Cores)",
     "osVersion": "27.3.1",
-    "uptime": "0d 3h 48m",
-    "uptimeThai": "0 วัน 3 ชั่วโมง 48 นาที",
+    "uptime": "0d 3h 58m",
+    "uptimeThai": "0 วัน 3 ชั่วโมง 58 นาที",
     "sleepDisabled": false,
     "powerStatus": "AC Power (80% · Sleep Disabled · Always-On)",
     "cpuCores": 12,
     "cpuLoad": [
-      "5.19",
-      "4.62",
-      "4.84"
+      "3.11",
+      "4.32",
+      "4.91"
     ],
     "ramTotal": "16 GB Unified Memory",
-    "swapUsed": "6687.12M",
-    "diskAvailable": "214Gi",
+    "swapUsed": "8597.31M",
+    "diskAvailable": "212Gi",
     "diskUsedPercent": "77%"
   },
   "macbookProM2": {
@@ -972,11 +972,11 @@
     "cost": "฿0 / เดือน (Hardware ซื้อขาด)",
     "billingDate": "ไม่มีค่าบริการรายเดือน",
     "vitals": {
-      "uptimeThai": "0 วัน 3 ชั่วโมง 48 นาที",
-      "cpuLoad": "5.19, 4.62, 4.84",
-      "freeDisk": "214Gi",
+      "uptimeThai": "0 วัน 3 ชั่วโมง 58 นาที",
+      "cpuLoad": "3.11, 4.32, 4.91",
+      "freeDisk": "212Gi",
       "usedDiskPercent": "77%",
-      "swapUsed": "6687.12M",
+      "swapUsed": "8597.31M",
       "battery": "80%",
       "powerStatus": "AC Power (80% · Sleep Disabled · Always-On)"
     },
@@ -1274,7 +1274,7 @@
       "domain": "b8b.group",
       "type": "Platform Hub",
       "code": 302,
-      "latency": "40ms",
+      "latency": "69ms",
       "ok": true,
       "ssl": {
         "ok": true,
@@ -1292,7 +1292,7 @@
       "domain": "b8b.homes",
       "type": "Cloudflare Pages",
       "code": 200,
-      "latency": "69ms",
+      "latency": "83ms",
       "ok": true,
       "ssl": {
         "ok": true,
@@ -1310,7 +1310,7 @@
       "domain": "trip.b8b.homes",
       "type": "Cloudflare Pages",
       "code": 200,
-      "latency": "48ms",
+      "latency": "51ms",
       "ok": true,
       "ssl": {
         "ok": true,
@@ -1328,7 +1328,7 @@
       "domain": "b8b.group",
       "type": "Web Platform",
       "code": 302,
-      "latency": "36ms",
+      "latency": "35ms",
       "ok": true,
       "ssl": {
         "ok": true,
@@ -1346,7 +1346,7 @@
       "domain": "b8b.group",
       "type": "Web Platform",
       "code": 302,
-      "latency": "34ms",
+      "latency": "55ms",
       "ok": true,
       "ssl": {
         "ok": true,
@@ -1500,7 +1500,7 @@
   ],
   "trustAndVerification": {
     "summary": "LINE ผ่านการรับรองโล่น้ำเงิน 100% 🔵 · Stripe พร้อมรับเงิน · Google ตรวจสอบ Scopes",
-    "lastSyncThai": "1 ม.ค. 2570 เวลา 02:48:53 น.",
+    "lastSyncThai": "1 ม.ค. 2570 เวลา 02:59:06 น.",
     "bwork": {
       "line": {
         "name": "LINE Official Account (@bwork / @254yglkl)",
